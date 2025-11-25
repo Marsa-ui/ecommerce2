@@ -1,0 +1,10 @@
+<prodotti>
+    <prodotto>
+        <nome>Galaxy S24</nome>
+        <prezzo>899</prezzo>
+    </prodotto>
+    <prodotto>
+        <nome>Galaxy A54</nome>
+        <prezzo>349</prezzo>
+    </prodotto>
+</prodotti>
